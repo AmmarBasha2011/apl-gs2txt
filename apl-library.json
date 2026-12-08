@@ -1,0 +1,20 @@
+{
+  "name": "gs2txt",
+  "package": "gs2txt",
+  "version": "1.0.0",
+  "title": "مكتبة gs2txt للغة APL",
+  "description": "مكتبة gs2txt للغة APL. كلمات عربية للغة APL تلف حزمة gs2txt.",
+  "entry": "gs2txt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gs2txt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gs2txt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gs2txt"
+}
