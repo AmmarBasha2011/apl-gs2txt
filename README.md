@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gs2txt للغة APL
 
 مكتبة gs2txt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gs2txt`.
